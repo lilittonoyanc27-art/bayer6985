@@ -1,0 +1,6 @@
+{
+  "name": "Armenian-Spanish Phrase Translator & Explainer",
+  "description": "An interactive Armenian-Spanish phrasebook, grammar explainer, and AI tutor helper designed for A1-A2 level learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
